@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
+
 """The layers of the library: your application, the hardware-agnostic core, the port contract, your port.
 
 Reads: Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from

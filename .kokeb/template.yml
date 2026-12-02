@@ -3,7 +3,7 @@
 # (tools/scaffold.py --check-drift, CI: kokeb-labs/ci-tools ru-template-drift) scaffolds the template again
 # with these arguments and compares the files it manages. List a file under `local` only when it differs on
 # purpose, with the reason.
-template: 70f14c1639cbe8627106195a92eeaeda700b9ec7
+template: unknown
 kind: "driver"
 name: "max22200"
 bus: "spi"

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file main.cpp
  * @brief The MAX22200 driver on your PC: start a simulated chip, drive two solenoid valves and read

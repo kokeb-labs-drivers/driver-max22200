@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file test_model.cpp
  * @brief The chip model on its own: its register map against the driver's (two readings of the

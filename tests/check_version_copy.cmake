@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
 # Fails unless the first line of FILE that starts with KEY (`version:`, `PROJECT_NUMBER`, `## [`) carries
 # VERSION, the CMake project version. Run by CTest for every file that holds its own copy of the version.
 #   cmake -DFILE=<path> -DKEY=<line prefix> -DVERSION=<x.y.z> -P tests/check_version_copy.cmake

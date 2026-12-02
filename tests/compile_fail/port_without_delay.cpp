@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file port_without_delay.cpp
  * @brief Must NOT compile: tEN and tWU at start-up need the port's DelayUs().

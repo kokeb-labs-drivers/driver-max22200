@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
 # Installs the package from BUILD_DIR into a scratch prefix, then configures, builds and runs
 # tests/install_consumer against that prefix only. Fails if a header the public headers include (the .ipp, the
 # generated version header) is not installed, or if the exported target is not max22200::max22200.

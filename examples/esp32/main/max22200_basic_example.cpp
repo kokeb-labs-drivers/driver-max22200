@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file max22200_basic_example.cpp
  * @brief Start the MAX22200 from the menuconfig values, cycle a solenoid valve on channel 0 and

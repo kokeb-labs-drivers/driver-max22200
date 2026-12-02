@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file mock_max22200_bus.hpp
  * @brief SPI mock ports over the chip model.

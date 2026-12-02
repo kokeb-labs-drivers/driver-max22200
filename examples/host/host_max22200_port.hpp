@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file host_max22200_port.hpp
  * @brief The host port: the driver's bus hooks over a simulated MAX22200, so the example runs on

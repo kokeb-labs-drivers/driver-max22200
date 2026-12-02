@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file main.cpp
  * @brief Builds the driver from the installed package only: headers, version header and .ipp.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file mock_max22200.hpp
  * @brief A protocol model of the MAX22200 and MAX22200A for the host tests, plus the mock ports in

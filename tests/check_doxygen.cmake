@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
 # Runs Doxygen with the repository's _config/Doxyfile (WARN_AS_ERROR = FAIL_ON_WARNINGS) into OUT_DIR, from the
 # repository root (the Doxyfile's paths are relative to it, as in the docs CI), so an
 # undocumented public symbol in inc/ fails CTest the same way it fails the docs CI.

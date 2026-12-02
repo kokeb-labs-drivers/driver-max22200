@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
 """Unspecified evaluation order in a test or fuzz check (docs/recurring-defects.md, RD-34).
 
 The arguments of a call are evaluated in an unspecified order: GCC on x86-64 evaluates them right to left, Clang and
