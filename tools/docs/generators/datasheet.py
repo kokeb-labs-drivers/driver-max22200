@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
+
 """Datasheet regions, generated from ``docs/datasheets.yml`` (handbook ADR-0019).
 
 * ``<!-- generated: datasheet-card -->``: the documents, their revision and where to get them (README, home page).

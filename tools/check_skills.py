@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
 """The agent skills and the agent context agree with the tree (Python 3.9+, standard library only).
 
     python3 -I tools/check_skills.py                  # the repository this file is in

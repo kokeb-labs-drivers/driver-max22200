@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file gpio_set_returns_void.cpp
  * @brief Must NOT compile: a GpioSet hook that cannot report a failed pin write does not satisfy

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file port_without_gpio_set.cpp
  * @brief Must NOT compile: CMD selects the Command Register, so the GpioSet hook is required.

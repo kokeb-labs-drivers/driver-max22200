@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file fuzz_max22200.cpp
  * @brief Fuzz target: the driver over a chip model and a bus that the fuzzer controls.

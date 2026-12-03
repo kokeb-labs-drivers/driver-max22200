@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file always_false_non_class.cpp
  * @brief Must NOT compile: `detail::kAlwaysFalse` depends on a class (the port or another class of

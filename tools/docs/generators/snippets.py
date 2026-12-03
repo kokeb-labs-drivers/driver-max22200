@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
+
 """``<!-- generated: quickstart-code -->``: the Quickstart example, copied from the compiled snippet file.
 
 The README cannot include files the way the site does, so this region carries a copy of the ``quickstart``

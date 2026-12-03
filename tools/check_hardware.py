@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
 """The hardware validation level and the safety class are stated once and agree everywhere (Python 3.9+, standard library only).
 
     python3 -I tools/check_hardware.py                # the repository this file is in

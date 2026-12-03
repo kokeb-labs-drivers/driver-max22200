@@ -113,7 +113,21 @@ struct Field {
  * @brief Not `constexpr`: called only for an integer literal out of the range of its suffix, so
  * that constant evaluation, and with it the build, fails there.
  */
+#if defined(__clang__) && (__clang_major__ < 14)
+// Clang 13, the declared compiler floor, does not evaluate a call of a consteval function that is
+// an argument in a template member, and then fails to link. On that compiler the literal operators
+// are constexpr: a value that does not fit is still a compile error wherever the literal is a
+// constant expression, and traps where it is not.
+inline void LiteralOutOfRange() noexcept {
+  __builtin_trap();
+}
+/// The keyword of the literal operators below: `constexpr` here.
+#define MAX22200_LITERAL_EVAL constexpr
+#else
 inline void LiteralOutOfRange() noexcept {}
+/// The keyword of the literal operators below: `consteval` here.
+#define MAX22200_LITERAL_EVAL consteval
+#endif
 
 /**
  * @brief A `uint8_t` integer literal, `7_u8`: an argument of exactly the parameter's type, with no
@@ -121,7 +135,7 @@ inline void LiteralOutOfRange() noexcept {}
  * @param v The literal; above 0xFF it does not compile.
  * @return `v` as `uint8_t`.
  */
-consteval uint8_t operator""_u8(unsigned long long v) noexcept {
+MAX22200_LITERAL_EVAL uint8_t operator""_u8(unsigned long long v) noexcept {
   if (v > 0xFFULL) {
     LiteralOutOfRange();
   }
@@ -134,12 +148,13 @@ consteval uint8_t operator""_u8(unsigned long long v) noexcept {
  * @param v The literal; above 0xFFFFFFFF it does not compile.
  * @return `v` as `uint32_t`.
  */
-consteval uint32_t operator""_u32(unsigned long long v) noexcept {
+MAX22200_LITERAL_EVAL uint32_t operator""_u32(unsigned long long v) noexcept {
   if (v > 0xFFFF'FFFFULL) {
     LiteralOutOfRange();
   }
   return static_cast<uint32_t>(v);
 }
+#undef MAX22200_LITERAL_EVAL
 
 } // namespace max22200::detail
 

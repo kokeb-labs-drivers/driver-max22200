@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file delay_us_narrowed.cpp
  * @brief Must NOT compile: a DelayUs hook with a narrower parameter would truncate the wake timeout

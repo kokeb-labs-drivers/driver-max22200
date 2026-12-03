@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file test_latch.cpp
  * @brief The driver-owned latch of clear-on-read flags (handbook KB-CPP-119), the faults latched

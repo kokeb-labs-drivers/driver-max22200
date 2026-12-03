@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-max22200 authors
 """Source layout: one source per header with the same stem, SDK code only in src/boundary/ (Python 3.9+, stdlib).
 
     python3 -I tools/check_layout.py                  # the repository this file is in

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file log_misdeclared.cpp
  * @brief Must NOT compile: a Log hook with another signature is rejected, not silently ignored

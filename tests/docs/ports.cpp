@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file ports.cpp
  * @brief The port with every optional hook, as shown on the Porting page. Compiled, never run.

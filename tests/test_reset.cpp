@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-max22200 authors
 /**
  * @file test_reset.cpp
  * @brief State the chip changes on its own: a power-on reset (UVLO, p22), flags it clears by
