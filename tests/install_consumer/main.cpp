@@ -39,10 +39,8 @@ public:
 int main() {
   NullPort port;
   max22200::MAX22200<NullPort> chip(port);
-  // SDO reads 0 (no command echo), so EnsureInitialized() must fail with DeviceIdMismatch: proof
-  // the template compiled and ran.
+  // SDO reads 0 (no command echo), so EnsureInitialized() must fail with NoDevice: proof the
+  // template compiled and ran.
   const auto r = chip.EnsureInitialized();
-  return (r.error == max22200::Error::DeviceIdMismatch && max22200::GetDriverVersion()[0] != '\0')
-             ? 0
-             : 1;
+  return (r.error == max22200::Error::NoDevice && max22200::GetDriverVersion()[0] != '\0') ? 0 : 1;
 }

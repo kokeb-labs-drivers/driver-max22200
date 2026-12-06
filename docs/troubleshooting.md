@@ -26,7 +26,8 @@ The port reported a failure: `Bus` from `EnsureInitialized()` or `Transfer()`, `
 ## EnsureInitialized returns NoDevice
 
 STATUS read 0xFFFFFFFF with a 0xFF fault byte: nothing pulls SDO low. SDO is open drain, so a missing chip, an
-unpowered chip and a sleeping chip all read 0xFF through the pull-up.
+unpowered chip and a sleeping chip all read 0xFF through the pull-up. The same status comes when STATUS reads all
+zeros and the wake-up write echoes 0x00: SDO is held low, by a short or a pull-down too strong for the chip.
 
 1. VM between 4.5 V and 36 V at the chip, and V18 at 1.8 V (the chip makes its own logic supply from VM).
 2. ENABLE high at the pin (above 0.9 V) when the first transfer starts.
@@ -37,7 +38,7 @@ unpowered chip and a sleeping chip all read 0xFF through the pull-up.
 The chip did not answer as a MAX22200 does: a 32-bit write did not echo its command byte (Figure 10), or STATUS
 read back after the wake-up does not hold what was written (ACTIVE set, every writable bit as sent).
 
-1. SDO stuck low (reads 0x00): a short, or a pull-up too strong for the chip to pull down.
+1. An echo that is neither the command nor 0x00 (for example 0xFF from one lost transfer).
 2. SDI not reaching the chip: the chip keeps taking `0x00` (a STATUS read) and never sees a write.
 3. CMD not reaching the chip, or changing too late: the command byte is taken as data. CMD must be high before the
    transfer starts and at the CSB rising edge.

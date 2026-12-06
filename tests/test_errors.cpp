@@ -28,11 +28,20 @@ TEST_CASE("NoDevice: nothing drives SDO at start-up") {
   CHECK_EQ(d.EnsureInitialized().error, Error::NoDevice);
 }
 
-TEST_CASE("DeviceIdMismatch: SDO stuck low") {
+TEST_CASE("NoDevice: SDO stuck low") {
   MinimalPort port;
   port.state.chip.miso = Miso::StuckLow;
   Driver d(port);
-  CHECK_EQ(d.EnsureInitialized().error, Error::DeviceIdMismatch);
+  CHECK_EQ(d.EnsureInitialized().error, Error::NoDevice);
+}
+
+TEST_CASE("A chip asleep with STATUS 0 and a correct echo is woken, not NoDevice") {
+  MinimalPort port;
+  Driver d(port);
+  REQUIRE(d.EnsureInitialized().ok());
+  REQUIRE(d.Deinitialize().ok());
+  port.state.chip.regs[max22200_test::chip::kBankStatus] = 0U; // asleep: STATUS reads all zeros
+  CHECK(d.EnsureInitialized().ok());
 }
 
 TEST_CASE("DeviceIdMismatch: SDI does not reach the chip") {

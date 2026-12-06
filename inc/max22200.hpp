@@ -603,7 +603,7 @@ private:
   Result<void> initialize() noexcept;
   Result<void> attempt() noexcept;
   Result<void> restartEnable() noexcept;
-  Result<uint32_t> wake() noexcept;
+  Result<uint32_t> wake(bool first_read_zero) noexcept;
   Result<void> checkStatus() noexcept;
   Result<void> checkRegisters() noexcept;
   Result<void> writeAll() noexcept;
@@ -629,6 +629,11 @@ private:
   /// All ones with a 0xFF fault byte: what a floating SDO reads, never latched as flags.
   [[nodiscard]] bool floatingReply(uint32_t value) const noexcept {
     return (value == 0xFFFFFFFFU) && (last_status_ == 0xFFU);
+  }
+  /// All zeros with a 0x00 fault byte: what an SDO held low reads. Possible STATUS of a sleeping
+  /// chip too, so it decides nothing alone.
+  [[nodiscard]] bool zeroReply(uint32_t value) const noexcept {
+    return (value == 0U) && (last_status_ == 0U);
   }
   [[nodiscard]] bool validOnMask(uint8_t mask) const noexcept;
   /// `rewrite`: channels written even where `next` equals the copy (bit n for channel n).

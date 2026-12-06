@@ -109,7 +109,7 @@ at 16, and each is produced by a test (`tests/test_errors.cpp`).
 | `Busy` | 7 | Never: the chip is never busy to SPI |
 | `DeviceFault` | 8 | Never: faults are data (`ReadStatus()`, `ReadFaults()`) |
 | `Unsupported` | 9 | `ReadFaultPin()` without `GpioRead()`; `ClearFaults(which)` on the MAX22200 |
-| `NoDevice` | 16 | At start-up, STATUS reads 0xFFFFFFFF with a 0xFF fault byte |
+| `NoDevice` | 16 | At start-up, STATUS reads 0xFFFFFFFF with a 0xFF fault byte, or reads all zeros and the wake-up write echoes 0x00 |
 | `Pin` | 17 | The port's `GpioSet()` (or `GpioRead()`) returned `false` |
 | `CommunicationError` | 18 | A COMER that went from 0 to 1 during each start-up attempt; on a running driver, the first call that sees COMER go from 0 to 1 in a fault byte (the miscounted write may be an earlier call's), or with `Verify::ReadBack` a read-back that differs while the fault byte shows COMER |
 | `WriteMismatch` | 19 | A register read back differs from what was written: at start-up, or with `Verify::ReadBack` |
@@ -136,8 +136,8 @@ Platform-free: the same code runs on any target with a C++20 compiler, including
 
 - **No chip ID.** The MAX22200 has no identification register. The start-up identity check is the datasheet's own
   procedure plus a read-back: the command echo of every 32-bit write (Figure 10), STATUS read back after tWU with
-  ACTIVE set and every writable bit as written, and every configuration register read back. A floating or stuck SDO,
-  an SDI that does not reach the chip, and a CMD that never goes high all fail it.
+  ACTIVE set and every writable bit as written, and every configuration register read back. A floating SDO or one
+  held low (`NoDevice`), an SDI that does not reach the chip, and a CMD that never goes high all fail it.
 - **No reset command.** The chip resets only at power-on. `EnsureInitialized()` writes every register the driver
   uses (STATUS, CFG_CH0 to CFG_CH7, CFG_DPM), so the start does not depend on what an earlier program left; FAULT is
   read-only and keeps its flags until they are cleared.

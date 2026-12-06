@@ -13,6 +13,9 @@ version bump (a minor bump before 1.0).
 
 ### Changed
 
+- An SDO held low is `NoDevice`, like one that floats high: when STATUS reads all zeros at start-up and the wake-up
+  write echoes 0x00, `EnsureInitialized()` returns `NoDevice` instead of `DeviceIdMismatch`. Any other wrong echo, or
+  a STATUS that reads back differently, stays `DeviceIdMismatch` (status 5).
 - The repository moved to kokeb-labs-drivers; URLs follow.
 - Takes driver-template #45: `tools/preflight.sh --container` also runs the ESP32 example builds and the MISRA scan, and
   the host tests accept the GCC 10 floor.

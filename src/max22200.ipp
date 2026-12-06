@@ -128,7 +128,7 @@ Result<void> MAX22200<Port>::attempt() noexcept {
   // with VM above UVLO (p22), so a write may not take while the supply settles, and may raise
   // COMER: wake it with bare ACTIVE writes until ACTIVE reads 1 with UVM clear ("wake-up
   // completed?").
-  const auto awake = wake();
+  const auto awake = wake(zeroReply(first.value)); // all zeros alone proves nothing
   if (!awake) {
     return Result<void>::Failure(awake.error);
   }
@@ -178,7 +178,7 @@ Result<void> MAX22200<Port>::clearComer() noexcept {
     }
     auto s = read32(reg::kStatus);
     if (s && (((s.value & reg::kActive) == 0U) || ((s.value & reg::kUvm) != 0U))) {
-      s = wake(); // the chip did not keep ACTIVE through ENABLE low: wake it again
+      s = wake(false); // the chip did not keep ACTIVE through ENABLE low: wake it again
     }
     if (!s) {
       return Result<void>::Failure(s.error);
@@ -211,7 +211,7 @@ Result<void> MAX22200<Port>::clearStartupFaults() noexcept {
 }
 
 template <SpiPort Port>
-Result<uint32_t> MAX22200<Port>::wake() noexcept {
+Result<uint32_t> MAX22200<Port>::wake(bool first_read_zero) noexcept {
   // Figure 6, "wake-up completed?", bounded by Config::wake_timeout_us. Each round: a bare ACTIVE
   // write (no mask bits: the masks and pair modes go in the full STATUS write of step 2 once the
   // chip is awake, so a refused write costs only a retry), tWU, a STATUS read, a pause to
@@ -224,7 +224,10 @@ Result<uint32_t> MAX22200<Port>::wake() noexcept {
       return Result<uint32_t>::Failure(poke.error);
     }
     if (poke.value.echo != reg::Command(reg::kStatus, true, false)) {
-      return Result<uint32_t>::Failure(Error::DeviceIdMismatch);
+      // A write's echo is never 0x00 (Figure 10): with STATUS also read as all zeros, SDO is held
+      // low and nothing answers. Any other echo is a chip, or something else, answering wrongly.
+      const bool held_low = first_read_zero && (poke.value.echo == 0x00U);
+      return Result<uint32_t>::Failure(held_low ? Error::NoDevice : Error::DeviceIdMismatch);
     }
     detail::DelayUs(bus_.GetPort(), reg::kWakeUpUs);
     waited_us += reg::kWakeUpUs;

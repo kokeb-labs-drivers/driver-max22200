@@ -48,7 +48,8 @@ enum class [[nodiscard]] Error : uint8_t {
   ///< low is not a reset (p14, p22).
   DeviceIdMismatch = 5, ///< At start-up, STATUS read back differs from what was written, or the
                         ///< command echo of a 32-bit write is wrong: not a MAX22200 answering, or
-                        ///< SDO or SDI broken.
+                        ///< SDO or SDI broken. Not for an SDO that is constant (all ones, or all
+                        ///< zeros from the first read on): that is `NoDevice`.
   Crc = 6,              ///< Not returned by this driver (the chip sends no CRC).
   Busy = 7,             ///< Not returned by this driver (the chip is never busy to SPI).
   DeviceFault = 8,      ///< Not returned by this driver: faults are data (`ReadStatus()`,
@@ -58,6 +59,8 @@ enum class [[nodiscard]] Error : uint8_t {
   // Chip-specific values start at 16; each one is returned by some call (tests/test_errors.cpp).
   NoDevice = 16,           ///< At start-up, STATUS read as 0xFFFFFFFF with a 0xFF fault byte:
                            ///< nothing drives SDO (no chip, no supply, ENABLE not reaching it).
+                           ///< Also STATUS read as all zeros and the wake-up write echoed as
+                           ///< 0x00: SDO is held low.
   Pin = 17,                ///< The port's `GpioSet()` could not drive CMD or ENABLE. A CMD that
                            ///< cannot go high would turn the command into data: nothing was sent.
   CommunicationError = 18, ///< COMER: the chip counted the wrong number of clocks in a write and

@@ -96,7 +96,7 @@ hardware** ([Status and limitations](limitations.md)).
 | Symptom | First thing to check |
 | --- | --- |
 | `EnsureInitialized()` returns `Bus` | Your port's `EnsureInitialized()` or `Transfer()` returned `false` |
-| `EnsureInitialized()` returns `NoDevice` | SDO reads 0xFF: VM, ENABLE, the SDO pull-up ([Troubleshooting](troubleshooting.md)) |
+| `EnsureInitialized()` returns `NoDevice` | SDO reads 0xFF (or 0x00): VM, ENABLE, the SDO pull-up ([Troubleshooting](troubleshooting.md)) |
 | `EnsureInitialized()` returns `DeviceIdMismatch` | SDI, CMD or CSB do not reach the chip |
 | `EnsureInitialized()` returns `Undervoltage` | VM is below about 4 V, or still rising |
 | The valve does not move | IREF and RREF, the HIT current against the valve's pull-in current, `ReadFaults()` |

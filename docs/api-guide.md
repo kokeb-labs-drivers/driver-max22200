@@ -72,7 +72,7 @@ the wake. On any other failure it drives ENABLE low again. It takes 48 transfers
 | --- | --- |
 | `InvalidArgument` | The `Config` fails `Validate()`; nothing was sent |
 | `Bus`, `Pin` | The port failed a transfer or a pin write |
-| `NoDevice` | SDO read 0xFF throughout: nothing drives it |
+| `NoDevice` | SDO read 0xFF throughout (nothing drives it), or 0x00 throughout (held low) |
 | `DeviceIdMismatch` | STATUS read back differs, or a write did not echo its command: SDI, CMD or CSB broken |
 | `WriteMismatch` | A configuration register did not take its write |
 | `Undervoltage` | UVM still set at `Config::wake_timeout_us`: VM below UVLO, slow, or UVM stuck (cycle VM) |
