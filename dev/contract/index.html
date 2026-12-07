@@ -1216,7 +1216,7 @@ at 16, and each is produced by a test (<code>tests/test_errors.cpp</code>).</p>
 <tr>
 <td><code>NoDevice</code></td>
 <td>16</td>
-<td>At start-up, STATUS reads 0xFFFFFFFF with a 0xFF fault byte</td>
+<td>At start-up, STATUS reads 0xFFFFFFFF with a 0xFF fault byte, or reads all zeros and the wake-up write echoes 0x00</td>
 </tr>
 <tr>
 <td><code>Pin</code></td>
@@ -1268,8 +1268,8 @@ stack buffer is 4 bytes (one 32-bit data phase).</p>
 <ul>
 <li><strong>No chip ID.</strong> The MAX22200 has no identification register. The start-up identity check is the datasheet's own
   procedure plus a read-back: the command echo of every 32-bit write (Figure 10), STATUS read back after tWU with
-  ACTIVE set and every writable bit as written, and every configuration register read back. A floating or stuck SDO,
-  an SDI that does not reach the chip, and a CMD that never goes high all fail it.</li>
+  ACTIVE set and every writable bit as written, and every configuration register read back. A floating SDO or one
+  held low (<code>NoDevice</code>), an SDI that does not reach the chip, and a CMD that never goes high all fail it.</li>
 <li><strong>No reset command.</strong> The chip resets only at power-on. <code>EnsureInitialized()</code> writes every register the driver
   uses (STATUS, CFG_CH0 to CFG_CH7, CFG_DPM), so the start does not depend on what an earlier program left; FAULT is
   read-only and keeps its flags until they are cleared.</li>
