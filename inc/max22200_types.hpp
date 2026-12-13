@@ -2,7 +2,7 @@
  * @file max22200_types.hpp
  * @brief Public types of the MAX22200 driver: errors, `Result<T>`, the channel and chip settings,
  * the configuration, status and faults, and the unit conversions.
- * @copyright Copyright (c) 2026 The driver-max22200 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is plain data with no platform dependency, so handlers, tests and tools can

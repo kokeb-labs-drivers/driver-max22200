@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-max22200 authors
+# Copyright (c) 2026 Kokeb Labs
 # The MISRA scan of CI (kokeb-labs/ci-tools ru-misra.yml) on this checkout, inside the MISRA image
 # (tools/ci-container/Dockerfile.misra). It reads the inputs from the caller workflow of this repository
 # (.github/workflows/ci-misra.yml), then runs what the workflow runs, with the same scripts of the pinned ci-tools

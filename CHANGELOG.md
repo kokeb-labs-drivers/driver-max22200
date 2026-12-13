@@ -150,7 +150,7 @@ version bump (a minor bump before 1.0).
 - `tools/preflight.sh` and the `verify` and `hardware-lessons-review` skills follow the template: every check CI runs
   that a workstation can run, in one command, and the rules for device resets, faults the chip clears itself, dropped
   writes, switch-offs that no uncertainty refuses, channels in doubt and a model that changes state on its own.
-- Follows the driver template's portable ownership: copyright belongs to `The driver-max22200 authors` (`LICENSE`, every
+- Follows the driver template's portable ownership: copyright belongs to `Kokeb Labs` (`LICENSE`, every
   source header, `driver.yml` `authors`, the docs footer). `tools/check_standalone.py` runs in the *Handbook source
   checks* job and keeps the code and docs about this chip only. `AGENTS.md` follows the template's structure; the
   issue and PR templates ask for the board, MCU and port in one field.

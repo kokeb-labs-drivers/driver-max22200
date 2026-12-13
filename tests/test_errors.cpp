@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_errors.cpp
  * @brief Each chip-specific error, and each base error the driver returns, is produced by a real

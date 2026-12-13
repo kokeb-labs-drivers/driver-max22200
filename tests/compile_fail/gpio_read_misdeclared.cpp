@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file gpio_read_misdeclared.cpp
  * @brief Must NOT compile: an optional GpioRead hook that cannot report a failed pin read is

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-max22200 authors
+# Copyright (c) 2026 Kokeb Labs
 
 """``<!-- generated: quickstart-code -->``: the Quickstart example, copied from the compiled snippet file.
 

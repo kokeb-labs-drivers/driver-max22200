@@ -15,7 +15,7 @@ site_name: MAX22200 Driver
 site_description: >-
   C++20 driver for the Analog Devices MAX22200 and MAX22200A octal 36 V, 1 A serial-controlled solenoid and motor drivers.
 repo_url: https://github.com/kokeb-labs-drivers/driver-max22200
-copyright: Copyright (c) 2026 The driver-max22200 authors
+copyright: Copyright (c) 2026 Kokeb Labs
 docs_dir: ../docs
 # Repository knowledge pages, managed by the template: read in the repository, linked from the skills, not in the site.
 not_in_nav: |

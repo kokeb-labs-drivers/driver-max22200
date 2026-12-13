@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-max22200 authors
+# Copyright (c) 2026 Kokeb Labs
 """Every source file states its licence and its copyright holder (Python 3.9+, standard library only).
 
     python3 -I tools/check_license_headers.py            # check the repository this file is in
@@ -25,7 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HEAD_LINES = 15
-TEMPLATE_AUTHOR = "The driver-max22200 authors"
+TEMPLATE_AUTHOR = "Kokeb Labs"
 COPY = "Copy" + "right (c)"  # not spelt out, so the stand-alone check does not read this file as a notice
 SLASH = {".hpp", ".cpp", ".ipp", ".h"}
 HASH = {".cmake", ".py", ".sh"}

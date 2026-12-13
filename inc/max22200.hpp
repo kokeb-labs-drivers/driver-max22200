@@ -1,7 +1,7 @@
 /**
  * @file max22200.hpp
  * @brief MAX22200 driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-max22200 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `max22200::MAX22200<Port>` drives one MAX22200 or MAX22200A octal solenoid and motor driver

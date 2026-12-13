@@ -2,7 +2,7 @@
  * @file max22200_registers.hpp
  * @brief MAX22200 register map: the Command Register, the 32-bit register banks, their fields,
  * reset values and the chip's timing.
- * @copyright Copyright (c) 2026 The driver-max22200 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Section, table and figure names refer to the datasheet, Analog Devices 19-100531 Rev 1 (3/25).

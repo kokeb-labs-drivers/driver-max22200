@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_bus_faults.cpp
  * @brief Every transfer and every pin write of every operation failed in turn: each failure is

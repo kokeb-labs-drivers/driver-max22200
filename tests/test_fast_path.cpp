@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_fast_path.cpp
  * @brief The one-transfer ONCH write and every way it is invalidated; the driver's copy after a

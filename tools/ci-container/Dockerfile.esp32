@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-max22200 authors
+# Copyright (c) 2026 Kokeb Labs
 # The ESP32 example build of ru-build.yml (native ESP-IDF install) on a workstation: the base CI image plus the
 # ESP-IDF release the workflows build with and the toolchain of the one target the examples use. Built by
 # `tools/preflight.sh --container` on first use. Native on arm64 and on x86-64: Espressif publishes both.

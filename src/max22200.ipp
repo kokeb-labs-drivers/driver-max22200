@@ -1,7 +1,7 @@
 /**
  * @file max22200.ipp
  * @brief MAX22200 driver implementation, included by `max22200.hpp`.
- * @copyright Copyright (c) 2026 The driver-max22200 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Section, table and figure names refer to the datasheet, Analog Devices 19-100531 Rev 1 (3/25).
  *

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-max22200 authors
+# Copyright (c) 2026 Kokeb Labs
 """The C++ language standard is declared once and agrees everywhere (Python 3.9+, standard library only).
 
     python3 -I tools/check_language.py                # the repository this file is in
