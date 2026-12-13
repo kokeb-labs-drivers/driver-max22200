@@ -13,6 +13,8 @@ version bump (a minor bump before 1.0).
 
 ### Changed
 
+- **plan-driver skill: the driver stands on its own.** The plan no longer surveys kb-core or proposes
+  concepts to it; section 5 lists what the driver asks of its own port and board instead.
 - An SDO held low is `NoDevice`, like one that floats high: when STATUS reads all zeros at start-up and the wake-up
   write echoes 0x00, `EnsureInitialized()` returns `NoDevice` instead of `DeviceIdMismatch`. Any other wrong echo, or
   a STATUS that reads back differently, stays `DeviceIdMismatch` (status 5).
