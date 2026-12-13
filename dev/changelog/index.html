@@ -1165,6 +1165,8 @@ affected API.</p>
 </ul>
 <h3 id="changed">Changed<a class="headerlink" href="#changed" title="Permanent link">&para;</a></h3>
 <ul>
+<li><strong>plan-driver skill: the driver stands on its own.</strong> The plan no longer surveys kb-core or proposes
+  concepts to it; section 5 lists what the driver asks of its own port and board instead.</li>
 <li>An SDO held low is <code>NoDevice</code>, like one that floats high: when STATUS reads all zeros at start-up and the wake-up
   write echoes 0x00, <code>EnsureInitialized()</code> returns <code>NoDevice</code> instead of <code>DeviceIdMismatch</code>. Any other wrong echo, or
   a STATUS that reads back differently, stays <code>DeviceIdMismatch</code> (status 5).</li>
