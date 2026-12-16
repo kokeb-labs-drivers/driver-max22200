@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-max22200 authors
+# Copyright (c) 2026 Kokeb Labs
 # The MISRA scan of ru-misra.yml on a workstation: CodeQL, the coding-standards pack, the Arm toolchain and the
 # scripts, each at the version and SHA-256 that tools/misra/toolchain.json of the pinned ci-tools commit names (its
 # install.py downloads from the official GitHub releases and refuses an archive whose hash differs). Built by

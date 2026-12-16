@@ -3,7 +3,7 @@
  * @file max22200_spi_interface.hpp
  * @brief The SPI port of the MAX22200 driver: the CRTP base, its pin enums, the `SpiPort` concept
  * and the two-phase register access.
- * @copyright Copyright (c) 2026 The driver-max22200 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from

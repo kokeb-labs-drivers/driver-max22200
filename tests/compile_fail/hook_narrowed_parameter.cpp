@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file hook_narrowed_parameter.cpp
  * @brief Must NOT compile: a Transfer hook with a narrower length would truncate every transfer, so

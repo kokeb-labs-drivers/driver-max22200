@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file replay_main.cpp
  * @brief Runs a fuzz target over saved inputs, for compilers without libFuzzer.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_max22200.cpp
  * @brief The driver against the protocol model: lifecycle, the start-up procedure of Figure 6,

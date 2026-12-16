@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file esp32_max22200_port.hpp
  * @brief ESP-IDF port for the MAX22200 driver: spi_master for the bus, GPIO for CMD, ENABLE and

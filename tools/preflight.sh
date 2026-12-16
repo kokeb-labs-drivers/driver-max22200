@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-max22200 authors
+# Copyright (c) 2026 Kokeb Labs
 # Every check CI runs that can run on a workstation, in one command, before every push (the `verify` skill).
 # CI minutes are not for finding what this finds: push only when it ends with "0 failure(s)".
 #

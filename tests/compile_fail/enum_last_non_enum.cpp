@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-max22200 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file enum_last_non_enum.cpp
  * @brief Must NOT compile: `detail::EnumLast` names the last enumerator of an enumeration, so an

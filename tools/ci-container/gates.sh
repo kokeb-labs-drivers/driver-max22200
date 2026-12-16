@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-max22200 authors
+# Copyright (c) 2026 Kokeb Labs
 # The CI gates that need Linux: coverage (GCC 14 + gcovr, MC/DC), ASan+UBSan tests, libFuzzer. Run inside the CI container
 # (`tools/preflight.sh --container` calls it). FUZZ_SECONDS per target (default 20; CI uses 60/120/600 by level).
 set -uo pipefail

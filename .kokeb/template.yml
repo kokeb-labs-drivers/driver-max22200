@@ -12,7 +12,7 @@ description: "C++20 driver for the Analog Devices MAX22200 and MAX22200A octal 3
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-max22200"
-author: "The driver-max22200 authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: "https://www.analog.com/en/products/max22200.html"
 platforms: [host, esp32]
