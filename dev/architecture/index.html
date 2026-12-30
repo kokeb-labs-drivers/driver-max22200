@@ -76,7 +76,7 @@
 
 
     
-  <link rel="stylesheet" href="../assets/kokeb/kokeb.css">
+  <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
 
     
       
@@ -1047,7 +1047,7 @@ copy of the chip's registers the driver keeps.</p>
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200.hpp"><code>inc/max22200.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200_spi_interface.hpp"><code>inc/max22200_spi_interface.hpp</code></a> <code>SpiInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200.hpp"><code>inc/max22200.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200_spi_interface.hpp"><code>inc/max22200_spi_interface.hpp</code></a> <code>SpiInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <h2 id="layers">Layers<a class="headerlink" href="#layers" title="Permanent link">&para;</a></h2>
 <table>
@@ -1061,17 +1061,17 @@ copy of the chip's registers the driver keeps.</p>
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200.hpp"><code>inc/max22200.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/src/max22200.ipp"><code>src/max22200.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200.hpp"><code>inc/max22200.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/src/max22200.ipp"><code>src/max22200.ipp</code></a></td>
 <td>Lifecycle, the programming procedure, the register copy, the checks, errors</td>
 </tr>
 <tr>
 <td>Types and registers</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200_types.hpp"><code>inc/max22200_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200_registers.hpp"><code>inc/max22200_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200_types.hpp"><code>inc/max22200_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200_registers.hpp"><code>inc/max22200_registers.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Config</code>, the encodings, the unit conversions, <code>Validate()</code>; the register map</td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200_spi_interface.hpp"><code>inc/max22200_spi_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200_spi_interface.hpp"><code>inc/max22200_spi_interface.hpp</code></a></td>
 <td>The CRTP base, <code>CtrlPin</code> and <code>GpioSignal</code>, the <code>SpiPort</code> concept, the two-phase access</td>
 </tr>
 <tr>
@@ -1081,7 +1081,7 @@ copy of the chip's registers the driver keeps.</p>
 </tr>
 <tr>
 <td>Kconfig layer</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200_kconfig.hpp"><code>inc/max22200_kconfig.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200_kconfig.hpp"><code>inc/max22200_kconfig.hpp</code></a></td>
 <td>Optional: a <code>Config</code> from ESP-IDF menuconfig</td>
 </tr>
 </tbody>
@@ -1148,6 +1148,29 @@ kept (<code>GetLastStatusByte()</code>); the command echo of a 32-bit write is c
 <p>Participants, left to right: Your code, MAX22200<Port> and Your port. The steps run from top to bottom. Your code sends SetChannel(2, true) to MAX22200<Port>. A note over MAX22200<Port> says: next = copy of ONCH | 0x04. MAX22200<Port> sends GpioSet(Cmd, ACTIVE) to Your port. MAX22200<Port> sends Transfer(0x81): write STATUS, 8 bit to Your port. Your port returns true, fault byte to MAX22200<Port>. MAX22200<Port> sends GpioSet(Cmd, INACTIVE) to Your port. MAX22200<Port> sends Transfer(next) to Your port. Your port returns true to MAX22200<Port>. A note over MAX22200<Port> says: copy of ONCH = next. MAX22200<Port> returns Result<void>{Ok} to Your code.</p>
 <p>Drawn from: <a href="../model/one-call-through-the-layers.seq.yml"><code>docs/model/one-call-through-the-layers.seq.yml</code></a>.</p>
 </details>
+<details class="kb-figure-steps">
+<summary>Step through this figure</summary>
+<div class="kb-walk">
+<ol class="kb-stack" id="kb-seq-one-call-through-the-layers-1" aria-label="Participants of the figure">
+<li data-layer="app"><span><b>Your code</b></span></li>
+<li data-layer="core"><span><b>MAX22200&lt;Port&gt;</b></span></li>
+<li data-layer="port"><span><b>Your port</b></span></li>
+</ol>
+<div class="kb-tour" data-stack="kb-seq-one-call-through-the-layers-1">
+<div class="kb-tour__step" data-layer="app core"><p><strong>Your code</strong> calls <strong>MAX22200&lt;Port&gt;</strong>: <code>SetChannel(2, true)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>MAX22200&lt;Port&gt;</strong> and <strong>Your port</strong>: next = copy of ONCH | 0x04</p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>MAX22200&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>GpioSet(Cmd, ACTIVE)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>MAX22200&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>Transfer(0x81): write STATUS, 8 bit</code></p></div>
+<div class="kb-tour__step" data-layer="port core"><p><strong>Your port</strong> answers <strong>MAX22200&lt;Port&gt;</strong> with <code>true, fault byte</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>MAX22200&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>GpioSet(Cmd, INACTIVE)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>MAX22200&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>Transfer(next)</code></p></div>
+<div class="kb-tour__step" data-layer="port core"><p><strong>Your port</strong> answers <strong>MAX22200&lt;Port&gt;</strong> with <code>true</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>MAX22200&lt;Port&gt;</strong> and <strong>Your port</strong>: copy of ONCH = next</p></div>
+<div class="kb-tour__step" data-layer="core app"><p><strong>MAX22200&lt;Port&gt;</strong> answers <strong>Your code</strong> with <code>Result&lt;void&gt;{Ok}</code></p></div>
+</div>
+</div>
+</details>
+
 <h2 id="the-register-copy">The register copy<a class="headerlink" href="#the-register-copy" title="Permanent link">&para;</a></h2>
 <p>The driver keeps what it wrote: the <code>Config</code> (STATUS fields, every CFG_CHn, CFG_DPM) and ONCH. It needs the copy
 because:</p>
@@ -1189,23 +1212,23 @@ because:</p>
 <tbody>
 <tr>
 <td>The public API</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200.hpp"><code>inc/max22200.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200.hpp"><code>inc/max22200.hpp</code></a></td>
 </tr>
 <tr>
 <td>How a call is implemented</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/src/max22200.ipp"><code>src/max22200.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/src/max22200.ipp"><code>src/max22200.ipp</code></a></td>
 </tr>
 <tr>
 <td>Register banks, bits and timing</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200_registers.hpp"><code>inc/max22200_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200_registers.hpp"><code>inc/max22200_registers.hpp</code></a></td>
 </tr>
 <tr>
 <td>The settings, encodings and conversions</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200_types.hpp"><code>inc/max22200_types.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200_types.hpp"><code>inc/max22200_types.hpp</code></a></td>
 </tr>
 <tr>
 <td>The port contract and the two-phase access</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/a8808ef1cbf27ddf659ccb11b572f7460cdee156/inc/max22200_spi_interface.hpp"><code>inc/max22200_spi_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/f16240ca55335ab264c270a92547d7dfcef971f3/inc/max22200_spi_interface.hpp"><code>inc/max22200_spi_interface.hpp</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -1332,7 +1355,7 @@ because:</p>
   
       <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
-    <script>
+    <script defer src="../assets/kokeb/kb-learn.js"></script><script>
     (function () {
       function fix() {
         var buttons = document.querySelectorAll(".md-version__current");
