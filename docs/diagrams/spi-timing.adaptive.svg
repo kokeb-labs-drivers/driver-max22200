@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1661" viewBox="0 0 640 1661" role="img" aria-labelledby="spi-timing-title spi-timing-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1661" viewBox="0 0 640 1661" role="img" aria-labelledby="spi-timing-title spi-timing-desc" font-family="'IBM Plex Sans', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
 <title id="spi-timing-title">SPI bus timing</title>
 <desc id="spi-timing-desc">SPI timing of the MAX22200 in mode 0 for a Command Register write: CMD high frames the transfer, CSB low frames the byte, SDI is read on each rising SCK edge and the open-drain SDO shifts the fault byte out.</desc>
 <style>
-.fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-paper:#F5F7FA;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;--fk-teal-strong:#0B7A72;--fk-teal-text:#0B5F59;--fk-teal-tint:#E6F6F4;}
-@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-paper:#18202B;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;--fk-teal-strong:#2BB3A3;--fk-teal-text:#A7F3E6;--fk-teal-tint:#0F2A28;}}
-:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-paper:#18202B;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;--fk-teal-strong:#2BB3A3;--fk-teal-text:#A7F3E6;--fk-teal-tint:#0F2A28;}
-:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-paper:#F5F7FA;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;--fk-teal-strong:#0B7A72;--fk-teal-text:#0B5F59;--fk-teal-tint:#E6F6F4;}
+.fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-paper:#F7F6F2;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;--fk-teal-strong:#0F7F71;--fk-teal-text:#0B5F54;--fk-teal-tint:#E4F4F1;}
+@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-paper:#1A1A19;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;--fk-teal-strong:#35B7A6;--fk-teal-text:#A5D9D0;--fk-teal-tint:#10302B;}}
+:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-paper:#1A1A19;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;--fk-teal-strong:#35B7A6;--fk-teal-text:#A5D9D0;--fk-teal-tint:#10302B;}
+:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-paper:#F7F6F2;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;--fk-teal-strong:#0F7F71;--fk-teal-text:#0B5F54;--fk-teal-tint:#E4F4F1;}
 .fk-f-blue-strong{fill:var(--fk-blue-strong)}.fk-s-blue-strong{stroke:var(--fk-blue-strong)}
 .fk-f-blue-text{fill:var(--fk-blue-text)}.fk-s-blue-text{stroke:var(--fk-blue-text)}
 .fk-f-blue-tint{fill:var(--fk-blue-tint)}.fk-s-blue-tint{stroke:var(--fk-blue-tint)}
@@ -166,19 +166,19 @@
 <path d="M418.4 671.8 L423.4 658.8 L450.1 658.8 L455.1 671.8 L450.1 684.8 L423.4 684.8 Z" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="fk-f-teal-tint fk-s-teal-strong"/>
 <rect x="32" y="1478.4" width="576" height="152.1" rx="10" stroke-width="1" class="fk-f-slate-tint fk-s-slate-soft"/>
 <text x="326.6" y="197.5" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">command byte, MSB first</text>
-<text x="32" y="245.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CMD</text>
+<text x="32" y="245.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CMD</text>
 <text x="167.4" y="293.6" font-size="14" font-weight="700" class="fk-f-ink">tCMS</text>
-<text x="32" y="328" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CSB</text>
+<text x="32" y="328" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CSB</text>
 <text x="189" y="357.9" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tCSS</text>
 <text x="464.3" y="357.9" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tCSH</text>
 <text x="528.6" y="392.1" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tCSPW</text>
-<text x="32" y="444.4" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SCK</text>
+<text x="32" y="444.4" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SCK</text>
 <rect x="322.6" y="422" width="8" height="34" rx="0" class="fk-f-canvas"/>
 <path d="M319.6 455 L325.6 423" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M327.6 455 L333.6 423" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="259.2" y="492.2" font-size="14" font-weight="700" class="fk-f-ink">tCL</text>
 <text x="277.6" y="526.4" font-size="14" font-weight="700" class="fk-f-ink">tCH</text>
-<text x="32" y="560.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SDI</text>
+<text x="32" y="560.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SDI</text>
 <text x="216.5" y="560.4" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">7</text>
 <text x="253.2" y="560.4" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">6</text>
 <text x="289.9" y="560.4" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">5</text>
@@ -190,7 +190,7 @@
 <path d="M327.6 571.4 L333.6 539.4" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="222.5" y="608.6" font-size="14" font-weight="700" class="fk-f-ink">tDS</text>
 <text x="240.9" y="642.8" font-size="14" font-weight="700" class="fk-f-ink">tDH</text>
-<text x="32" y="677.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SDO</text>
+<text x="32" y="677.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SDO</text>
 <text x="216.5" y="676.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-teal-text">7</text>
 <text x="253.2" y="676.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-teal-text">6</text>
 <text x="289.9" y="676.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-teal-text">5</text>
@@ -201,43 +201,43 @@
 <path d="M319.6 687.8 L325.6 655.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M327.6 687.8 L333.6 655.8" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="32" y="720.2" font-size="17" font-weight="700" class="fk-f-ink">Timing values</text>
-<text x="32" y="756.7" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCMS</text>
+<text x="32" y="756.7" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCMS</text>
 <text x="608" y="756.7" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 20 ns</text>
 <text x="32" y="776.9" font-size="15" class="fk-f-ink2">CMD setup time before CSB falls</text>
 <text x="32" y="797" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="829.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCSS</text>
+<text x="32" y="829.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCSS</text>
 <text x="608" y="829.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 30 ns</text>
 <text x="32" y="849.8" font-size="15" class="fk-f-ink2">CSB fall to the first SCK rise</text>
 <text x="32" y="869.9" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="902.4" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCSH</text>
+<text x="32" y="902.4" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCSH</text>
 <text x="608" y="902.4" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 30 ns</text>
 <text x="32" y="922.6" font-size="15" class="fk-f-ink2">CSB hold time</text>
 <text x="32" y="942.8" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="975.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCSPW</text>
+<text x="32" y="975.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCSPW</text>
 <text x="608" y="975.2" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 30 ns</text>
 <text x="32" y="995.5" font-size="15" class="fk-f-ink2">CSB pulse width high</text>
 <text x="32" y="1015.6" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="1048.1" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCLK</text>
+<text x="32" y="1048.1" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCLK</text>
 <text x="608" y="1048.1" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 100 ns</text>
 <text x="32" y="1068.3" font-size="15" class="fk-f-ink2">SCK clock period</text>
 <text x="32" y="1088.5" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="1120.9" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCH</text>
+<text x="32" y="1120.9" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCH</text>
 <text x="608" y="1120.9" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 30 ns</text>
 <text x="32" y="1141.2" font-size="15" class="fk-f-ink2">SCK pulse width high</text>
 <text x="32" y="1161.3" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="1193.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCL</text>
+<text x="32" y="1193.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCL</text>
 <text x="608" y="1193.8" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 30 ns</text>
 <text x="32" y="1214" font-size="15" class="fk-f-ink2">SCK pulse width low</text>
 <text x="32" y="1234.2" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="1266.6" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tDS</text>
+<text x="32" y="1266.6" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tDS</text>
 <text x="608" y="1266.6" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 10 ns</text>
 <text x="32" y="1286.9" font-size="15" class="fk-f-ink2">SDI setup time</text>
 <text x="32" y="1307" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="1339.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tDH</text>
+<text x="32" y="1339.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tDH</text>
 <text x="608" y="1339.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 10 ns</text>
 <text x="32" y="1359.7" font-size="15" class="fk-f-ink2">SDI hold time</text>
 <text x="32" y="1379.9" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
-<text x="32" y="1412.3" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tDO</text>
+<text x="32" y="1412.3" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tDO</text>
 <text x="608" y="1412.3" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">max 40 ns</text>
 <text x="32" y="1432.5" font-size="15" class="fk-f-ink2">SDO propagation delay (310 Ω and 20 pF to 3.3 V)</text>
 <text x="32" y="1452.7" font-size="14" class="fk-f-muted">Datasheet Electrical Characteristics (SPI Specifications), p. 10</text>
