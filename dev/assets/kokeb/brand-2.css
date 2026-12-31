@@ -158,10 +158,13 @@
 }
 .md-typeset .kb-hero p { color: #ecebe7; }
 .md-typeset .kb-hero .kb-kicker { color: #e8b84a; }
+/* The banner is dark in both color schemes, so its inline code is too. */
+.md-typeset .kb-hero code { color: #ecebe7; background: #2a261c; }
 
 [data-md-color-scheme="slate"] .md-typeset .kb-steps > ol > li::before { color: #0b0b0c; background: #e8b84a; }
 
 @media print {
   .md-typeset .kb-hero, [data-md-color-scheme="slate"] .md-typeset .kb-hero { background: none; }
   .md-typeset .kb-hero p, .md-typeset .kb-hero .kb-kicker { color: #000000; }
+  .md-typeset .kb-hero code { color: #000000; background: none; }
 }
