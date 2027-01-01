@@ -15,12 +15,12 @@
   --kb-palette-ink: #0b0b0c;
   --kb-palette-ink-light: #f7f6f2;
   --kb-palette-night: #0b0b0c;
-  --md-text-font: "IBM Plex Sans", "Plex Fallback";
-  --md-code-font: "IBM Plex Mono", "JetBrains Mono Fallback";
+  --md-text-font: "KB Sans", "KB Sans Fallback";
+  --md-code-font: "KB Mono", "JetBrains Mono Fallback";
 }
 
 @font-face {
-  font-family: "Plex Fallback";
+  font-family: "KB Sans Fallback";
   src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Arimo"), local("Helvetica");
   size-adjust: 100.2%;
   ascent-override: 102.3%;

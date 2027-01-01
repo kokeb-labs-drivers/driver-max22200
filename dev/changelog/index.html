@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -1161,6 +1161,8 @@ affected API.</p>
 </ul>
 <h3 id="changed">Changed<a class="headerlink" href="#changed" title="Permanent link">&para;</a></h3>
 <ul>
+<li>The ESP32 examples build with espidf-tools v1.1.0, which takes ESP-IDF v5.5.7 (Mbed TLS 3.6.8 security fixes) instead
+  of the moving <code>release/v5.5</code>; the CI container has the same commit.</li>
 <li><strong>plan-driver skill: the driver stands on its own.</strong> The plan no longer surveys kb-core or proposes
   concepts to it; section 5 lists what the driver asks of its own port and board instead.</li>
 <li>An SDO held low is <code>NoDevice</code>, like one that floats high: when STATUS reads all zeros at start-up and the wake-up

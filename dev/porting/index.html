@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -1207,7 +1207,7 @@
 <!-- /generated -->
 
 <p>The driver never calls your SDK. It calls hooks on a class you derive from <code>max22200::SpiInterface&lt;Self&gt;</code> (in
-<a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/9e3c15afb6dad2799458f8000d9cfdf6e60495d1/inc/max22200_spi_interface.hpp"><code>inc/max22200_spi_interface.hpp</code></a>). The base uses CRTP and declares no hook
+<a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/12e0c8865d4fbbbc6881c2b5d62581fc28f8231a/inc/max22200_spi_interface.hpp"><code>inc/max22200_spi_interface.hpp</code></a>). The base uses CRTP and declares no hook
 itself; the driver template is constrained by the <code>max22200::SpiPort</code> concept, so calls are resolved at compile
 time (no virtual functions, nothing to allocate) and a missing or misdeclared hook is a compile error at the point
 of use.</p>
@@ -1482,14 +1482,14 @@ check each rule.</p>
 <p>Every port lives with its example, in <code>examples/&lt;platform&gt;/</code>; the driver has none. <a href="../platforms/">Platforms</a> lists
 them and how to add one.</p>
 <ul>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/9e3c15afb6dad2799458f8000d9cfdf6e60495d1/examples/host/host_max22200_port.hpp"><code>examples/host/host_max22200_port.hpp</code></a>: any PC, against a simulated
+<li><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/12e0c8865d4fbbbc6881c2b5d62581fc28f8231a/examples/host/host_max22200_port.hpp"><code>examples/host/host_max22200_port.hpp</code></a>: any PC, against a simulated
   chip. Start from it for a host build or a test bench; it is also the smallest complete port.</li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/9e3c15afb6dad2799458f8000d9cfdf6e60495d1/examples/esp32/main/esp32_max22200_port.hpp"><code>examples/esp32/main/esp32_max22200_port.hpp</code></a>: ESP-IDF, with
+<li><a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/12e0c8865d4fbbbc6881c2b5d62581fc28f8231a/examples/esp32/main/esp32_max22200_port.hpp"><code>examples/esp32/main/esp32_max22200_port.hpp</code></a>: ESP-IDF, with
   every hook. Start from it for any ESP-IDF target.</li>
 </ul>
 <h2 id="check-your-port">Check your port<a class="headerlink" href="#check-your-port" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Build it: the ports on this page are compiled by the host CI from <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/9e3c15afb6dad2799458f8000d9cfdf6e60495d1/tests/docs/my_port.hpp"><code>tests/docs/</code></a>,
+<li>Build it: the ports on this page are compiled by the host CI from <a href="https://github.com/kokeb-labs-drivers/driver-max22200/blob/12e0c8865d4fbbbc6881c2b5d62581fc28f8231a/tests/docs/my_port.hpp"><code>tests/docs/</code></a>,
    with the driver instantiated over them.</li>
 <li>Call <code>EnsureInitialized()</code>: <code>Ok</code> proves that CMD, ENABLE, SDI and SDO work: every 32-bit write echoed its
    command and every register read back what was written. <code>NoDevice</code> means SDO reads 0xFF (no supply, ENABLE low,
