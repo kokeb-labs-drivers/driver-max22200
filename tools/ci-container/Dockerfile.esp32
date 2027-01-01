@@ -4,13 +4,13 @@
 # ESP-IDF release the workflows build with and the toolchain of the one target the examples use. Built by
 # `tools/preflight.sh --container` on first use. Native on arm64 and on x86-64: Espressif publishes both.
 #
-# CI clones the tip of release/v5.5 each run; this image pins the commit that was the tip when it was written
-# (the one the CI logs print as "ESP-IDF release/v5.5 is <sha>"). Bump IDF_COMMIT and IDF_VERSION together
+# CI clones v5.5.7, which idf_versions.yml of examples/esp32/scripts names for release/v5.5; this image pins the same
+# commit (the CI logs print it as "ESP-IDF v5.5.7 is <sha>"). Bump IDF_COMMIT and IDF_VERSION together
 # (docs/testing.md, "Bumping the pins").
 ARG BASE=kokeb-ci:local
 FROM ${BASE}
 ARG IDF_VERSION=release/v5.5
-ARG IDF_COMMIT=56b130f5cab7cca36bf1d729b7539be02ef99986
+ARG IDF_COMMIT=90072eb93770b5edeea9fe97456a240fc71645fd
 ARG IDF_TARGET=esp32c6
 ENV DEBIAN_FRONTEND=noninteractive IDF_PATH=/opt/esp-idf IDF_TOOLS_PATH=/opt/espressif
 # What install.sh and idf.py need beyond the base image (the ESP-IDF getting-started prerequisites).
